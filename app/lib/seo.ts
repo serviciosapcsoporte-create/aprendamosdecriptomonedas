@@ -55,7 +55,7 @@ export const organizationLd = {
   "@id": `${SITE_URL}/#organization`,
   name: BRAND,
   url: `${SITE_URL}/`,
-  logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png`, width: 512, height: 512 },
+  logo: { "@type": "ImageObject", url: `${SITE_URL}/logo-512.png`, width: 512, height: 512 },
   image: { "@id": `${SITE_URL}/#organization-logo` },
   description: SITE_DESCRIPTION,
   founder: { "@id": `${SITE_URL}/#alejandro` },

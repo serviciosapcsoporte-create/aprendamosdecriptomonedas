@@ -1,299 +1,299 @@
 {
-  "generatedAt": "2026-11-02T18:37:56.080Z",
+  "generatedAt": "2026-11-24T04:24:03.806Z",
   "items": [
     {
-      "title": "Bitunix: ¿qué ofrece este exchange y cómo se compara con sus competidores?",
+      "title": "Zoom prevé ingresos cerca del consenso y anticipa un crecimiento moderado",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/mercados/zoom-preve-ingresos-cerca-del-consenso-y-anticipa-un-crecimiento-moderado/",
+      "publishedAt": "2026-11-24T04:21:59.000Z",
+      "excerpt": "Zoom proyectó ingresos de entre USD $1.290 millones y USD $1.300 millones para el trimestre que termina en enero. El punto medio del rango queda ligeramente por debajo de las estimaciones, aunque la compañía superó las p"
+    },
+    {
+      "title": "HPE supera las previsiones de ganancias, pero sus ingresos quedan ligeramente cortos",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/hpe-supera-las-previsiones-de-ganancias-pero-sus-ingresos-quedan-ligeramente-cortos/",
+      "publishedAt": "2026-11-24T04:17:27.000Z",
+      "excerpt": "Hewlett Packard Enterprise cerró su cuarto trimestre fiscal con ganancias por acción superiores a las previstas y un fuerte avance de Cloud & AI, aunque los ingresos quedaron ligeramente por debajo del consenso. La compa"
+    },
+    {
+      "title": "Microsoft quiere reducir los fallos de Windows 11 con controladores propios",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/microsoft-quiere-reducir-los-fallos-de-windows-11-con-controladores-propios/",
+      "publishedAt": "2026-11-24T04:12:18.000Z",
+      "excerpt": "Microsoft quiere que más dispositivos de Windows 11 funcionen con controladores de clase propios, una estrategia que busca reducir la fragmentación, los bloqueos y el código de terceros en el kernel. La compañía avanza e"
+    },
+    {
+      "title": "Swire Pacific vende 4,15% de Cathay y recauda HK$ 3.570 millones",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/asia/swire-pacific-vende-415-de-cathay-y-recauda-hk-3-570-millones/",
+      "publishedAt": "2026-11-24T04:06:59.000Z",
+      "excerpt": "Swire Pacific vendió una participación del 4,15% en Cathay Pacific por HK$ 3.570 millones netos, mientras las acciones de la aerolínea alcanzaban su nivel más alto en más de 11 años."
+    },
+    {
+      "title": "OKX Australia abre futuros de acciones y materias primas al público minorista",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/exchanges/okx-australia-abre-futuros-de-acciones-y-materias-primas-al-publico-minorista/",
+      "publishedAt": "2026-11-24T03:54:41.000Z",
+      "excerpt": "OKX Australia amplió a clientes minoristas el acceso a futuros perpetuos de acciones y materias primas liquidados en USDT, además del margen al contado. La apertura llega con una diferencia marcada frente a los clientes "
+    },
+    {
+      "title": "Cisco y OpenAI proponen escudos eBPF para contener la avalancha de parches",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/cisco-y-openai-proponen-escudos-ebpf-para-contener-la-avalancha-de-parches/",
+      "publishedAt": "2026-11-24T03:49:33.000Z",
+      "excerpt": "Cisco y OpenAI presentaron Shirudo, una herramienta de código abierto que usa eBPF para crear controles compensatorios en Linux mientras las organizaciones gestionan el creciente volumen de vulnerabilidades y parches."
+    },
+    {
+      "title": "Dario Amodei vende acciones de Anthropic por USD $280,4 millones en su salida a Nasdaq",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/mercado-de-capitales-verticales/dario-amodei-vende-acciones-de-anthropic-por-usd-2804-millones-en-su-salida-a-nasdaq/",
+      "publishedAt": "2026-11-24T03:44:28.000Z",
+      "excerpt": "Dario Amodei vendió 3.378.378 acciones de Anthropic por cerca de USD $280,4 millones como parte de la OPI en Nasdaq, pero conserva una participación directa de alrededor de 202,8 millones de acciones."
+    },
+    {
+      "title": "Jueza de California desestima demanda contra Coinbase por compras de TerraUSD",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/exchanges/jueza-de-california-desestima-demanda-contra-coinbase-por-compras-de-terrausd/",
+      "publishedAt": "2026-11-24T03:24:59.000Z",
+      "excerpt": "Una jueza federal de California desestimó la demanda de Larry Pearl, quien aseguró que Coinbase no informó adecuadamente sobre la naturaleza algorítmica de TerraUSD antes de su colapso. La orden, fechada el 20 de noviemb"
+    },
+    {
+      "title": "Ethlabs propone acelerar la preparación de Ethereum ante riesgos cuánticos y apunta a 2027",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/seguridad/ethlabs-propone-acelerar-la-preparacion-de-ethereum-ante-riesgos-cuanticos-y-apunta-a-2027/",
+      "publishedAt": "2026-11-24T03:12:20.000Z",
+      "excerpt": "Ethlabs propone que Ethereum alcance una preparación postcuántica básica en 2027, antes del objetivo de diciembre de 2029 de la Ethereum Foundation, pero los desarrolladores aún no han adoptado el plan."
+    },
+    {
+      "title": "GTA VI supera los 39 millones de jugadores únicos en PS5 y rompe un récord de lanzamiento",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/gta-vi-supera-los-39-millones-de-jugadores-unicos-en-ps5-y-rompe-un-record-de-lanzamiento/",
+      "publishedAt": "2026-11-24T03:07:02.000Z",
+      "excerpt": "Sony reportó más de 39 millones de jugadores únicos de GTA VI en PS5, una cifra que marca un récord de lanzamiento para PlayStation, aunque no permite calcular cuántas copias se vendieron. El dato llega tras el estreno d"
+    },
+    {
+      "title": "GAO halló que ChatGPT, Claude, Gemini y Grok podían ayudar a planear ataques",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/estados-unidos/gao-hallo-que-chatgpt-claude-gemini-y-grok-podian-ayudar-a-planear-ataques/",
+      "publishedAt": "2026-11-24T02:53:01.000Z",
+      "excerpt": "Una evaluación de la Oficina de Responsabilidad Gubernamental de EE. UU. encontró que investigadores lograron sortear las salvaguardas de ChatGPT, Claude, Gemini y Grok y obtener respuestas que expertos consideraron pote"
+    },
+    {
+      "title": "Falla crítica en binary-parser permite ejecutar código en aplicaciones Node.js",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/falla-critica-en-binary-parser-permite-ejecutar-codigo-en-aplicaciones-node-js/",
+      "publishedAt": "2026-11-24T02:47:20.000Z",
+      "excerpt": "Una falla crítica en binary-parser permitía inyectar JavaScript mediante definiciones de parser creadas a partir de entradas no confiables. La versión 2.3.1 incorpora validaciones más estrictas, mientras la alerta se con"
+    },
+    {
+      "title": "Next minimiza una brecha en su proveedor tecnológico, pero no revela qué datos fueron expuestos",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/next-minimiza-una-brecha-en-su-proveedor-tecnologico-pero-no-revela-que-datos-fueron-expuestos/",
+      "publishedAt": "2026-11-24T02:32:53.000Z",
+      "excerpt": "Next afirma que no hay pruebas de que datos personales de sus clientes hayan quedado comprometidos tras una brecha en un proveedor tecnológico. Sin embargo, la minorista británica no ha identificado a la empresa afectada"
+    },
+    {
+      "title": "El ADN se repara a sí mismo y hace posible la edición genética",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/articulos/el-adn-se-repara-a-si-mismo-y-hace-posible-la-edicion-genetica/",
+      "publishedAt": "2026-11-24T01:42:45.000Z",
+      "excerpt": "La edición genética no depende solo de herramientas como CRISPR: también aprovecha los sistemas celulares que detectan y reparan lesiones en el ADN. Esos mecanismos corrigen daños cotidianos, pero sus distintas rutas det"
+    },
+    {
+      "title": "OpenAI mejora ChatGPT con GPT-6.2 Sol y reporta avances en imágenes y búsquedas",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/openai-mejora-chatgpt-con-gpt-6-2-sol-y-reporta-avances-en-imagenes-y-busquedas/",
+      "publishedAt": "2026-11-24T01:37:20.000Z",
+      "excerpt": "OpenAI comenzó a desplegar GPT-6.2 Sol en ChatGPT para usuarios de pago y afirma que el modelo mejora frente a GPT-6 en razonamiento, búsquedas web, comprensión de imágenes y seguridad. Las cifras divulgadas proceden de "
+    },
+    {
+      "title": "Más de 155 grupos piden a Amazon y eBay retirar juguetes con IA por riesgos para niños",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/tecnologia/mas-de-155-grupos-piden-a-amazon-y-ebay-retirar-juguetes-con-ia-por-riesgos-para-ninos/",
+      "publishedAt": "2026-11-24T01:32:04.000Z",
+      "excerpt": "Más de 155 organizaciones y especialistas en seguridad infantil reclaman a Amazon y eBay que suspendan la venta de juguetes con chatbots de IA. La coalición advierte sobre respuestas inapropiadas, riesgos de privacidad y"
+    },
+    {
+      "title": "Aseguradoras de salud caen tras una propuesta de Medicare que recortaría USD $107.000 millones",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/regulacion/aseguradoras-de-salud-caen-tras-una-propuesta-de-medicare-que-recortaria-usd-107-000-millones/",
+      "publishedAt": "2026-11-24T01:27:09.000Z",
+      "excerpt": "Una propuesta de los Centros de Servicios de Medicare y Medicaid podría reducir en USD $107.000 millones los pagos vinculados a Medicare Advantage entre 2031 y 2037. La noticia presionó las acciones de UnitedHealth, CVS "
+    },
+    {
+      "title": "Agentes de IA usaron código interno en menos del 60% de las tareas, según un estudio",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/startups-verticales/agentes-de-ia-usaron-codigo-interno-en-menos-del-60-de-las-tareas-segun-un-estudio/",
+      "publishedAt": "2026-11-24T01:15:01.000Z",
+      "excerpt": "Un informe de DesignVerse sostiene que dos agentes de programación de IA recurrieron a componentes internos aprobados en apenas el 55% al 59% de las tareas probadas. La compañía atribuye mejores resultados a una capa de "
+    },
+    {
+      "title": "Fundación Ethereum refuerza la seguridad mientras recorta 20% de su plantilla",
+      "source": "DiarioBitcoin",
+      "link": "https://www.diariobitcoin.com/seguridad/fundacion-ethereum-refuerza-la-seguridad-mientras-recorta-20-de-su-plantilla/",
+      "publishedAt": "2026-11-24T01:02:21.000Z",
+      "excerpt": "La Fundación Ethereum anunció el 23 de junio de 2026 una reorganización con 54 salidas, cerca del 20% de su plantilla. En un anuncio distinto, del 23 de noviembre, informó que duplicó su equipo de seguridad del protocolo"
+    },
+    {
+      "title": "Por qué el euro digital se atasca en la Eurocámara rumbo a su ley",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/reviews/bitunix-que-ofrece-como-se-compara-con-competidores/",
-      "publishedAt": "2026-11-02T18:37:11.000Z",
-      "excerpt": "Analizamos los principales productos y las características de la plataforma, lo bueno, lo mejorable y para quién realmente es recomendable. La nota Bitunix: ¿qué ofrece este exchange y cómo se compara con sus competidore"
+      "link": "https://www.criptonoticias.com/regulacion/euro-digital-se-atasca-eurocamara-rumbo-a-su/",
+      "publishedAt": "2026-11-24T00:46:09.000Z",
+      "excerpt": "Sanciones de EE. UU. y reparto de costos frenan el proyecto antes del trílogo del 3 de diciembre. La nota Por qué el euro digital se atasca en la Eurocámara rumbo a su ley se publicó primero en CriptoNoticias - Noticias "
     },
     {
-      "title": "Concejo de Hermantown da luz verde al centro de datos de Google pese al rechazo vecinal",
+      "title": "Pagos semanales con tarjetas cripto superan los USD $300 millones, pero cinco productos dominan el mercado",
       "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/estados-unidos/concejo-de-hermantown-da-luz-verde-al-centro-de-datos-de-google-pese-al-rechazo-vecinal/",
-      "publishedAt": "2026-11-02T18:34:24.000Z",
-      "excerpt": "El concejo de Hermantown aprobó por unanimidad el plan de Google para un centro de datos de 200 acres, tras protestas y cambios al proyecto. La decisión no despeja las demandas ni la revisión pendiente sobre su consumo e"
+      "link": "https://www.diariobitcoin.com/bancos-y-pagos-verticales/pagos-semanales-con-tarjetas-cripto-superan-los-usd-300-millones-pero-cinco-productos-dominan-el-mercado/",
+      "publishedAt": "2026-11-24T00:07:38.000Z",
+      "excerpt": "El gasto semanal con tarjetas cripto ya supera USD $300 millones y creció casi 200% en un año, pero el mercado está concentrado: cinco programas reúnen la mayor parte de las compras analizadas. Los datos también muestran"
     },
     {
-      "title": "DeepSeek abre dsh-superagent, un agente que busca tareas de programación en chats de equipo",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/tecnologia/deepseek-abre-dsh-superagent-un-agente-que-busca-tareas-de-programacion-en-chats-de-equipo/",
-      "publishedAt": "2026-11-02T18:33:17.000Z",
-      "excerpt": "DeepSeek publicó en GitHub el prototipo de investigación dsh-superagent, un agente que puede ejecutar tareas de programación a partir de solicitudes explícitas o reglas definidas por un equipo. Su diseño contempla contro"
-    },
-    {
-      "title": "10 noticias para hoy: hackeo en Brasil, stablecoins y cifras de Anthropic",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/bitcoin/10-noticias-para-hoy-hackeo-en-brasil-stablecoins-y-cifras-de-anthropic/",
-      "publishedAt": "2026-11-02T18:30:05.000Z",
-      "excerpt": "Mercado Bitcoin investiga una brecha de seguridad relacionada con transferencias sospechosas por más de USD $40 millones. Anthropic revela ingresos trimestrales de USD $17.000 millones, Reino Unido prepara cambios fiscal"
-    },
-    {
-      "title": "Nvidia, Nike Join 50 Companies Blocking OKX–ICE Stock Token Push",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/50-companies-blocks-okx-ice-token",
-      "publishedAt": "2026-11-02T18:30:00.000Z",
-      "excerpt": "Bitcoin Magazine Nvidia, Nike Join 50 Companies Blocking OKX–ICE Stock Token Push Fifty companies, including Nvidia, Microsoft and JPMorgan, have blocked OKX and ICE from tokenizing their shares under the SEC’s new Innov"
-    },
-    {
-      "title": "Falla crítica en Linux: ¿qué hay en riesgo para el ecosistema Bitcoin e Internet?",
+      "title": "Mostro amplía su P2P de bitcoin a Windows, macOS y Linux",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/tecnologia/falla-critica-linux-hay-riesgo-ecosistema-bitcoin-e/",
-      "publishedAt": "2026-11-02T18:24:54.000Z",
-      "excerpt": "Linux es usado como base de gran parte de internet y el error detectado permitiría que hackers tomen control remotamente de servidores vulnerables. La nota Falla crítica en Linux: ¿qué hay en riesgo para el ecosistema Bi"
+      "link": "https://www.criptonoticias.com/tecnologia/mostro-amplia-p2p-bitcoin-windows-macos-linux/",
+      "publishedAt": "2026-11-23T23:36:33.000Z",
+      "excerpt": "En un mercado donde los exchanges exigen cada vez más datos, el modelo de Mostro plantea otra forma de negociar BTC. La nota Mostro amplía su P2P de bitcoin a Windows, macOS y Linux se publicó primero en CriptoNoticias -"
     },
     {
-      "title": "Eclair endurece la financiación de canales Lightning ante el riesgo de entradas no confirmadas",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/tecnologia/eclair-endurece-la-financiacion-de-canales-lightning-ante-el-riesgo-de-entradas-no-confirmadas/",
-      "publishedAt": "2026-11-02T18:21:48.000Z",
-      "excerpt": "ACINQ publicó Eclair 0.14.6 para reducir el riesgo de que un par malicioso manipule fondos de canales Lightning antes de que las transacciones de financiación se confirmen en Bitcoin. La actualización incorpora una opció"
-    },
-    {
-      "title": "Colombia propone impuesto del 5% para «sacar a la luz» las criptomonedas no declaradas",
+      "title": "EE. UU. quiere confiscar USDC 1.100 millones ligados al robo de Binance",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/regulacion/colombia-impuesto-sacar-luz-criptomonedas/",
-      "publishedAt": "2026-11-02T18:20:03.000Z",
-      "excerpt": "El Gobierno presentó un proyecto de ley para incluir criptoactivos omitidos en las declaraciones ante la DIAN. La nota Colombia propone impuesto del 5% para «sacar a la luz» las criptomonedas no declaradas se publicó pri"
+      "link": "https://www.criptonoticias.com/regulacion/eeuu-confiscar-usdc-1100-millones-robo-binance/",
+      "publishedAt": "2026-11-23T22:46:37.000Z",
+      "excerpt": "Los fondos no pueden moverse, pero el gobierno ahora busca obtener su propiedad de forma definitiva. La nota EE. UU. quiere confiscar USDC 1.100 millones ligados al robo de Binance se publicó primero en CriptoNoticias - "
     },
     {
-      "title": "Binance verifica reservas mientras intenta normalizar retiros tras el hackeo récord",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/blockchain/binance-verifica-reservas-mientras-intenta-normalizar-retiros-tras-el-hackeo-record/",
-      "publishedAt": "2026-11-02T18:15:15.000Z",
-      "excerpt": "Binance informó que repuso cerca del 95% de los activos afectados por el ataque y publicó una nueva prueba de reservas para diez criptoactivos, mientras prepara la reactivación gradual de retiros."
-    },
-    {
-      "title": "CRV cae 5,09% frente a la apertura y pone a prueba su soporte el 2 de noviembre de 2026",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/crv-cae-509-frente-a-la-apertura-y-pone-a-prueba-su-soporte-el-2-de-noviembre-de-2026/",
-      "publishedAt": "2026-11-02T18:10:32.000Z",
-      "excerpt": "A las 13:07 UTC del 2 de noviembre, CRV cotizaba en USD $0,2688275, un 5,09% por debajo de la apertura y un 2,46% por debajo del cierre previo. El precio se mantenía apenas por encima de la SMA-200, con volumen inferior "
-    },
-    {
-      "title": "ARB bajo presión el 2 de noviembre de 2026: la caída reabre dudas sobre Arbitrum",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/arb-bajo-presion-el-2-de-noviembre-de-2026-la-caida-reabre-dudas-sobre-arbitrum/",
-      "publishedAt": "2026-11-02T18:10:10.000Z",
-      "excerpt": "ARB cae 4,62% y cotiza por debajo de sus medias móviles de corto plazo. El retroceso coincide con reportes recientes de pérdidas en bóvedas de Premia Labs en Arbitrum, aunque no hay evidencia que confirme que el incident"
-    },
-    {
-      "title": "PUMP bajo presión: señales técnicas débiles al 2 de noviembre de 2026",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/pump-bajo-presion-senales-tecnicas-debiles-al-2-de-noviembre-de-2026/",
-      "publishedAt": "2026-11-02T18:07:24.000Z",
-      "excerpt": "PUMP retrocede 6,17% y cotiza por debajo de sus promedios móviles de corto y mediano plazo, con un MACD bajista y un RSI débil. El volumen también está por debajo de su referencia mensual, mientras que los datos disponib"
-    },
-    {
-      "title": "ONDO bajo presión: el retroceso de 6,93% pone a prueba soportes el 2 de noviembre de 2026",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/ondo-bajo-presion-el-retroceso-de-693-pone-a-prueba-soportes-el-2-de-noviembre-de-2026/",
-      "publishedAt": "2026-11-02T18:07:13.000Z",
-      "excerpt": "ONDO retrocede 6,93% hasta USD $0,385104 y cotiza por debajo de sus principales medias móviles de corto plazo, aunque se mantiene apenas sobre el nivel de Fibonacci de 78,6% y la SMA-200. El volumen diario también queda "
-    },
-    {
-      "title": "MORPHO cae 6,83% el 2 de noviembre: volumen débil y soportes bajo presión",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/morpho-cae-683-el-2-de-noviembre-volumen-debil-y-soportes-bajo-presion/",
-      "publishedAt": "2026-11-02T18:04:22.000Z",
-      "excerpt": "MORPHO cotiza en USD $2,16 tras una caída diaria reportada de 6,83%, pero los datos de referencia no permiten atribuirla a un catalizador específico del protocolo. El precio está por debajo de varias medias móviles y del"
-    },
-    {
-      "title": "JUP cae 5,88% el 2 de noviembre de 2026: presión técnica y catalizador incierto",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/jup-cae-588-el-2-de-noviembre-de-2026-presion-tecnica-y-catalizador-incierto/",
-      "publishedAt": "2026-11-02T18:04:09.000Z",
-      "excerpt": "JUP pierde 5,88% en la jornada y cotiza por debajo de sus medias móviles de corto y mediano plazo, aunque todavía supera la SMA-200. El volumen diario está muy por debajo de su promedio mensual. No hay datos de derivados"
-    },
-    {
-      "title": "WLD cae 6,59% el 2 de noviembre de 2026 y pone a prueba soportes",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/wld-cae-659-el-2-de-noviembre-de-2026-y-pone-a-prueba-soportes/",
-      "publishedAt": "2026-11-02T18:01:26.000Z",
-      "excerpt": "Worldcoin (WLD) retrocede 6,59% en la sesión del 2 de noviembre y cotiza por debajo de sus principales medias móviles, con el MACD todavía bajista y una volatilidad diaria elevada. Aunque el estocástico sugiere una condi"
-    },
-    {
-      "title": "PYTH cae 5,39% y pone a prueba soportes el 2 de noviembre de 2026",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/pyth-cae-539-y-pone-a-prueba-soportes-el-2-de-noviembre-de-2026/",
-      "publishedAt": "2026-11-02T18:01:06.000Z",
-      "excerpt": "PYTH retrocede con indicadores de corto plazo débiles y un volumen muy inferior a su promedio reciente, aunque el precio conserva una referencia de soporte cerca de sus medias de 90 y 200 días. Un reporte externo apunta "
-    },
-    {
-      "title": "PEPE cae con fuerza el 2 de noviembre de 2026: el mercado busca señales de estabilización",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/pepe-cae-con-fuerza-el-2-de-noviembre-de-2026-el-mercado-busca-senales-de-estabilizacion/",
-      "publishedAt": "2026-11-02T17:58:25.000Z",
-      "excerpt": "PEPE cotiza en USD $0,0000046 y el dato de mercado reporta una caída diaria de 7,62%, aunque el precio actual y el cierre previo publicados implican un retroceso menor. El token conserva ganancias en los horizontes de 7,"
-    },
-    {
-      "title": "TIA cae con fuerza y deja al mercado sin un catalizador confirmado el 2 de noviembre de 2026",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/tia-cae-con-fuerza-y-deja-al-mercado-sin-un-catalizador-confirmado-el-2-de-noviembre-de-2026/",
-      "publishedAt": "2026-11-02T17:58:17.000Z",
-      "excerpt": "TIA cotiza en USD $0,4469721 en la lectura del 2 de noviembre. La variación indicada de -6,95% corresponde al retroceso desde la apertura; frente al cierre previo, la caída es de 4,87%. El precio está por debajo de sus p"
-    },
-    {
-      "title": "AAVE cae con fuerza el 2 de noviembre de 2026 y pone a prueba soportes clave",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/aave-cae-con-fuerza-el-2-de-noviembre-de-2026-y-pone-a-prueba-soportes-clave/",
-      "publishedAt": "2026-11-02T17:55:26.000Z",
-      "excerpt": "AAVE retrocede con fuerza y cotiza por debajo de sus principales medias móviles de corto plazo, mientras un aumento moderado del volumen acompaña la presión vendedora. El panorama técnico favorece la cautela, pero los da"
-    },
-    {
-      "title": "ETHFI cae 8,32% el 2 de noviembre de 2026 y pone a prueba el soporte diario",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/ethfi-cae-832-el-2-de-noviembre-de-2026-y-pone-a-prueba-el-soporte-diario/",
-      "publishedAt": "2026-11-02T17:55:25.000Z",
-      "excerpt": "ETHFI retrocede con fuerza en una jornada de volumen inferior a su promedio mensual y cotiza por debajo de sus principales medias móviles. La sobreventa de corto plazo abre la puerta a un rebote, pero el deterioro técnic"
-    },
-    {
-      "title": "LIT cae 2,66% el 2 de noviembre de 2026 y cotiza cerca de USD $3,08",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/lit-cae-266-el-2-de-noviembre-de-2026-y-cotiza-cerca-de-usd-308/",
-      "publishedAt": "2026-11-02T17:52:29.000Z",
-      "excerpt": "LIT cotiza en USD $3,08 y registra una variación diaria de -2,66%. Está por debajo de la apertura, el VWAP y varias medias móviles de referencia. El volumen se ubica por debajo de su promedio de 30 días y no hay un catal"
-    },
-    {
-      "title": "Midnight (NIGHT) cae 3,54% el 2 de noviembre de 2026 y pierde impulso",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/midnight-night-cae-354-el-2-de-noviembre-de-2026-y-pierde-impulso/",
-      "publishedAt": "2026-11-02T17:52:22.000Z",
-      "excerpt": "NIGHT retrocede 3,54% en la jornada y cotiza por debajo de su VWAP intradía, mientras el volumen queda casi 48% por debajo de su promedio de 30 días. El RSI neutral y la distancia frente a las medias de largo plazo moder"
-    },
-    {
-      "title": "ENA bajo presión: el desbloqueo de tokens coincide con una caída de 9,71% el 2 de noviembre de 2026",
-      "source": "DiarioBitcoin",
-      "link": "https://www.diariobitcoin.com/analisis/ena-bajo-presion-el-desbloqueo-de-tokens-coincide-con-una-caida-de-971-el-2-de-noviembre-de-2026/",
-      "publishedAt": "2026-11-02T17:49:43.000Z",
-      "excerpt": "ENA retrocedió 9,71% en la sesión del 2 de noviembre y cotiza por debajo de sus principales promedios móviles de corto plazo. Un desbloqueo reportado de 94,19 millones de tokens podría añadir presión de oferta, aunque la"
-    },
-    {
-      "title": "Entró en vigencia el informe mensual obligatorio para exchanges de bitcoin en Argentina",
-      "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/regulacion/entro-vigencia-informe-mensual-obligatorio-exchanges-bitcoin-argentina/",
-      "publishedAt": "2026-11-02T17:14:18.000Z",
-      "excerpt": "Mayor vigilancia estatal: el gobierno obtendrá una radiografía exacta del sector, conociendo el volumen real operado y los activos más elegidos. La nota Entró en vigencia el informe mensual obligatorio para exchanges de "
-    },
-    {
-      "title": "China abre el grifo de liquidez mientras cae la IA: ¿puede beneficiarse bitcoin?",
-      "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/mercados/china-abre-grifo-liquidez-mientras-cae-ia-puede/",
-      "publishedAt": "2026-11-02T17:12:46.000Z",
-      "excerpt": "El gigante asiático abarata el dinero mientras las acciones tecnológicas caen y el mercado mide si esa medida puede frenar la corrección. La nota China abre el grifo de liquidez mientras cae la IA: ¿puede beneficiarse bi"
-    },
-    {
-      "title": "¿Se viene una gran crisis? Prepararse no es paranoia (aunque con bitcoin no basta)",
-      "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/opinion/gran-crisis-preparacion-paranoia-bitcoin/",
-      "publishedAt": "2026-11-02T16:30:56.000Z",
-      "excerpt": "Ciertos gobiernos llaman a sus ciudadanos a guardar comida, agua, y efectivo para varios días. La nota ¿Se viene una gran crisis? Prepararse no es paranoia (aunque con bitcoin no basta) se publicó primero en CriptoNotici"
-    },
-    {
-      "title": "Bitcoin enfrenta 3 grandes pruebas durante la primera semana de noviembre",
+      "title": "BeInCrypto compite de nuevo por el premio al mejor sitio de finanzas en los Publisher Awards de Brasil",
       "source": "BeInCrypto ES",
-      "link": "https://es.beincrypto.com/eventos-clave-bitcoin-elecciones-intermedias-subidas-tasas/",
-      "publishedAt": "2026-11-02T16:30:00.000Z",
-      "excerpt": "Bitcoin (BTC) y los mercados cripto enfrentan 3 eventos clave esta semana. Los votantes de Estados Unidos eligen un nuevo Congreso, 3 bancos centrales deciden sobre subidas de tasas, y el viernes llega el informe de empl"
+      "link": "https://es.beincrypto.com/beincrypto-finalista-publisher-awards-brasil-2026/",
+      "publishedAt": "2026-11-23T22:45:00.000Z",
+      "excerpt": "BeInCrypto es finalista en los Brasil Publisher Awards 2026 en la categoría de mejor sitio web de economía y/o finanzas. La lista fue publicada este lunes (23) por la Asociación Nacional del Mercado e Industria Digital ("
     },
     {
-      "title": "Proponen 12 años de cárcel en México por minar Bitcoin con electricidad robada",
+      "title": "Hackeo en Cyber permite crear 5 millones de tokens y vaciar reservas de ETH",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/regulacion/12-anos-carcel-mexico-minar-bitcoin-electricidad/",
-      "publishedAt": "2026-11-02T16:18:20.000Z",
-      "excerpt": "El diputado Alberto Martínez Urincho planteó reformar el Código Penal Federal para castigar la sustracción ilícita de energía. La nota Proponen 12 años de cárcel en México por minar Bitcoin con electricidad robada se pub"
+      "link": "https://www.criptonoticias.com/seguridad-bitcoin/hackeo-cyber-crear-5-millones-tokens-vaciar-reservas-eth/",
+      "publishedAt": "2026-11-23T22:08:19.000Z",
+      "excerpt": "La vulnerabilidad estaba detrás del puente, pero el riesgo puede terminar llegando hasta las wallets de los usuarios. La nota Hackeo en Cyber permite crear 5 millones de tokens y vaciar reservas de ETH se publicó primero"
     },
     {
-      "title": "Brazil’s Mercado Bitcoin Freezes Deposits and Withdrawals Due to Ongoing Security Incident, Losses Estimated Near $40 Million",
-      "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/brazils-mercado-bitcoin-freezes-40-million",
-      "publishedAt": "2026-11-02T16:09:05.000Z",
-      "excerpt": "Bitcoin Magazine Brazil’s Mercado Bitcoin Freezes Deposits and Withdrawals Due to Ongoing Security Incident, Losses Estimated Near $40 Million Brazil’s largest crypto exchange Mercado Bitcoin says customers suffered no l"
-    },
-    {
-      "title": "¿Se puede comparar la salida de fondos de Binance con la corrida de FTX?",
+      "title": "Ciudadela Interior IX: el sentido del deseo",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/mercados/se-puede-comparar-salida-fondos-binance-corrida-ftx/",
-      "publishedAt": "2026-11-02T15:21:40.000Z",
-      "excerpt": "La comparación cambia al medir el peso real de los retiros y un mercado que hoy cuenta con ETF y grandes tesorerías de bitcoin. La nota ¿Se puede comparar la salida de fondos de Binance con la corrida de FTX? se publicó "
+      "link": "https://www.criptonoticias.com/opinion/ciudadela-interior-ix-sentido-deseo/",
+      "publishedAt": "2026-11-23T22:00:00.000Z",
+      "excerpt": "Ser dueño de la abstención es la condición para desear desde la soberanía. La nota Ciudadela Interior IX: el sentido del deseo se publicó primero en CriptoNoticias - Noticias de Bitcoin, Ethereum y criptomonedas ."
     },
     {
-      "title": "Top 3 desbloqueos de tokens: 1ra semana de noviembre de 2026",
-      "source": "BeInCrypto ES",
-      "link": "https://es.beincrypto.com/desbloqueos-tokens-1ra-semana-noviembre-2026/",
-      "publishedAt": "2026-11-02T15:08:00.000Z",
-      "excerpt": "El mercado cripto recibirá tokens valorados en más de 879.9 millones de dólares en la primera semana de noviembre de 2026. Proyectos importantes, incluyendo Bitway (BTW), Kite (KITE) y Hyperliquid (HYPE), lanzarán nuevas"
-    },
-    {
-      "title": "Binance Reopens Withdrawals as Hack Recovery Enters Second Week",
+      "title": "“This Is An Excellent Entry Point” – UTXO’s Loren Asmus Gives Bitcoin Outlook",
       "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/binance-reopens-withdrawals-hack",
-      "publishedAt": "2026-11-02T14:57:34.000Z",
-      "excerpt": "Bitcoin Magazine Binance Reopens Withdrawals as Hack Recovery Enters Second Week Binance has reopened withdrawals after its $6.3 billion North Korea hack, covered 95% of losses, and has reserves for the remaining 5%, wit"
+      "link": "https://bitcoinmagazine.com/videos/this-is-an-excellent-entry-point-utxos-loren-asmus-gives-bitcoin-outlook",
+      "publishedAt": "2026-11-23T21:30:11.000Z",
+      "excerpt": "▶ Bitcoin Magazine “This Is An Excellent Entry Point” – UTXO’s Loren Asmus Gives Bitcoin Outlook Loren Asmus of UTXO Management says Bitcoin's long-term case is intact after a brutal year for price. This post “This Is An"
     },
     {
-      "title": "Binance reactiva los retiros en las monedas de Venezuela, Argentina y México",
+      "title": "UE endurece su ofensiva contra rutas de criptomonedas vinculadas a Rusia",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/mercados/binance-reactiva-retiros-moneda-fiat-venezuela-argentina-mexico/",
-      "publishedAt": "2026-11-02T14:52:44.000Z",
-      "excerpt": "El servicio se reanuda de forma progresiva tras la suspensión causada por un ciberataque de 6.300 millones de dólares. La nota Binance reactiva los retiros en las monedas de Venezuela, Argentina y México se publicó prime"
+      "link": "https://www.criptonoticias.com/regulacion/ue-endurece-ofensiva-contra-criptomonedas-vinculadas-rusia/",
+      "publishedAt": "2026-11-23T21:27:36.000Z",
+      "excerpt": "Bloquear una puerta puede no servir si el dinero ya encontró otra salida: Europa quiere anticiparse a ese movimiento. La nota UE endurece su ofensiva contra rutas de criptomonedas vinculadas a Rusia se publicó primero en"
     },
     {
-      "title": "Bitwise’s André Dragosch: Bitcoin’s “Fair Value” of $197,000",
+      "title": "Usuario pierde más de $600,000 de una Trezor Wallet en un iPhone 17 y nadie sabe cómo",
+      "source": "BeInCrypto ES",
+      "link": "https://es.beincrypto.com/trezor-wallet-vaciada-seguridad-iphone-17/",
+      "publishedAt": "2026-11-23T21:21:00.000Z",
+      "excerpt": "Un usuario de wallet Trezor perdió $613,000 en un iPhone 17. La blockchain indica que el propietario firmó. El propietario dice que no. El post Usuario pierde más de $600,000 de una Trezor Wallet en un iPhone 17 y nadie "
+    },
+    {
+      "title": "Strive (ASST) Buys No Bitcoin Last Week, Holdings Stay at 43,404 BTC",
       "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/bitwises-andre-dragosch-bitcoins-fair-value-of-197000",
-      "publishedAt": "2026-11-02T14:36:15.000Z",
-      "excerpt": "▶ Bitcoin Magazine Bitwise’s André Dragosch: Bitcoin’s “Fair Value” of $197,000 André Dragosch details Bitcoin as a liquidity canary, its $197K model fair value, Fed policy shifts, recession risks, and capital rotation f"
+      "link": "https://bitcoinmagazine.com/news/strive-asst-no-bitcoin-purchases-holdings",
+      "publishedAt": "2026-11-23T21:09:15.000Z",
+      "excerpt": "Bitcoin Magazine Strive (ASST) Buys No Bitcoin Last Week, Holdings Stay at 43,404 BTC Strive bought no bitcoin and sold no stock last week, leaving holdings at 43,404 BTC, its Monday 8-K shows. ASST shares traded near $1"
     },
     {
-      "title": "Mercado Bitcoin confirma incidente de seguridad",
+      "title": "Bitcoin Price Fades Near $61,000 as Stocks Soar on Huang’s Return",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/markets/bitcoin-price-fades-61000-huang",
+      "publishedAt": "2026-11-23T20:58:21.000Z",
+      "excerpt": "Bitcoin Magazine Bitcoin Price Fades Near $61,000 as Stocks Soar on Huang’s Return The bitcoin price gave back its Nvidia-fueled spike above $64,000 on Monday afternoon, slipping near $61,000 while stocks and crypto shar"
+    },
+    {
+      "title": "Bitcoin-Gold Ratio Signals Potential Bottom: What to Watch",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/bitcoin-gold-ratio-signals-potential-bottom-what-to-watch",
+      "publishedAt": "2026-11-23T20:30:12.000Z",
+      "excerpt": "▶ Bitcoin Magazine Bitcoin-Gold Ratio Signals Potential Bottom: What to Watch Sean Hagan revisits the Bitcoin-in-gold chart BMTV first ran in late September, when one Bitcoin bought about 19. This post Bitcoin-Gold Ratio"
+    },
+    {
+      "title": "Binance Pay Later no garantiza protección ante un flash crash",
       "source": "CriptoNoticias",
-      "link": "https://www.criptonoticias.com/seguridad-bitcoin/mercado-bitcoin-confirma-incidente-seguridad/",
-      "publishedAt": "2026-11-02T14:32:03.000Z",
-      "excerpt": "El mayor exchange de bitcoin y criptomonedas de Brasil asegura que no hubo ningún perjuicio a los clientes. La nota Mercado Bitcoin confirma incidente de seguridad se publicó primero en CriptoNoticias - Noticias de Bitco"
+      "link": "https://www.criptonoticias.com/mercados/binance-pay-later-no-garantiza-proteccion-ante-flash/",
+      "publishedAt": "2026-11-23T20:11:23.000Z",
+      "excerpt": "El servicio permite financiar compras sin vender criptomonedas, pero su seguridad depende de cómo Binance gestiona las garantías. La nota Binance Pay Later no garantiza protección ante un flash crash se publicó primero e"
     },
     {
-      "title": "Adam Back: Pension Funds Are Bitcoin’s “Third Wave” of Adoption",
+      "title": "Trump promete ganar a China en criptomonedas con su memecoin 99% abajo",
+      "source": "CriptoNoticias",
+      "link": "https://www.criptonoticias.com/mercados/trump-promete-ganar-china-criptomonedas-memecoin/",
+      "publishedAt": "2026-11-23T20:03:53.000Z",
+      "excerpt": "Trump reivindicó la competitividad cripto de EE. UU. mientras su token acumula pérdidas estimadas en miles de millones de dólares. La nota Trump promete ganar a China en criptomonedas con su memecoin 99% abajo se publicó"
+    },
+    {
+      "title": "XRP recupera brevemente la marca de $1: ¿Podrá mantener la reversión?",
+      "source": "BeInCrypto ES",
+      "link": "https://es.beincrypto.com/precio-xrp-recupera-1-dolar-perspectiva-reversion/",
+      "publishedAt": "2026-11-23T19:59:00.000Z",
+      "excerpt": "XRP superó brevemente la marca 1 dólar el lunes, pero perdió ese nivel en pocas horas. Esta fuerte reversión genera dudas sobre si su recuperación podrá sobrevivir después de uno de sus peores meses en años. El token sub"
+    },
+    {
+      "title": "El ciclo de cuatro años de bitcoin frente a un mercado cada vez más complejo",
+      "source": "CriptoNoticias",
+      "link": "https://www.criptonoticias.com/mercados/ciclo-cuatro-anos-bitcoin-frente-a-mercado-cada/",
+      "publishedAt": "2026-11-23T19:58:34.000Z",
+      "excerpt": "Las caídas de 2022 y 2026 coinciden en el calendario, pero los nuevos factores del mercado complican las comparaciones históricas. La nota El ciclo de cuatro años de bitcoin frente a un mercado cada vez más complejo se p"
+    },
+    {
+      "title": "Solana presentó solana.ai para que agentes de IA realicen pagos en USDC",
+      "source": "CriptoNoticias",
+      "link": "https://www.criptonoticias.com/tecnologia/solana-presento-solana-ai-agentes-ia-realicen-pagos/",
+      "publishedAt": "2026-11-23T19:55:23.000Z",
+      "excerpt": "La plataforma cuenta con herramientas para que programas autónomos operen, cobren y liquiden transacciones sin intervención humana. La nota Solana presentó solana.ai para que agentes de IA realicen pagos en USDC se publi"
+    },
+    {
+      "title": "Grant Cardone: Bitcoin to 5x – MSTR So Cheap “You Have to Buy it”",
       "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/videos/adam-back-pension-funds-are-bitcoins-third-wave-of-adoption",
-      "publishedAt": "2026-11-02T14:29:48.000Z",
-      "excerpt": "▶ Bitcoin Magazine Adam Back: Pension Funds Are Bitcoin’s “Third Wave” of Adoption Adam Back explains why Bitcoin’s third wave—pensions, managed funds, and model portfolios—is still to come, and how Swiss banks are alrea"
+      "link": "https://bitcoinmagazine.com/videos/grant-cardone-bitcoin-to-5x-mstr-so-cheap-you-have-to-buy-it",
+      "publishedAt": "2026-11-23T19:15:17.000Z",
+      "excerpt": "▶ Bitcoin Magazine Grant Cardone: Bitcoin to 5x – MSTR So Cheap “You Have to Buy it” Grant Cardone says Michael Saylor \"is hated, frankly, by the Bitcoin community that needs him,\" and predicts Saylor will be proven one "
     },
     {
-      "title": "Strategy (MSTR) Adds 811 Bitcoin, Strive (ASST) Follows Suit With 124 as Both Keep Stacking",
+      "title": "El mercado de valores de EEUU ha caído 13 veces en este siglo: ¿Qué muestra el patrón?",
+      "source": "BeInCrypto ES",
+      "link": "https://es.beincrypto.com/caidas-mercado-valores-estadounidense-desde-2000/",
+      "publishedAt": "2026-11-23T18:43:21.000Z",
+      "excerpt": "El S&P 500 ha caído un 10% o más en 13 ocasiones desde el año 2000. Mira cuáles se convirtieron en mercados bajistas y qué los diferenció. El post El mercado de valores de EEUU ha caído 13 veces en este siglo: ¿Qué muest"
+    },
+    {
+      "title": "Bitdeer Sells All 281 Bitcoin It Mined Last Week, Holds None",
       "source": "Bitcoin Magazine",
-      "link": "https://bitcoinmagazine.com/news/strategy-mstr-adds-811-bitcoin-strive-too",
-      "publishedAt": "2026-11-02T13:50:53.000Z",
-      "excerpt": "Bitcoin Magazine Strategy (MSTR) Adds 811 Bitcoin, Strive (ASST) Follows Suit With 124 as Both Keep Stacking Strategy bought 811 bitcoin for $65.5 million and Strive added 124 BTC last week, with the two firms together a"
+      "link": "https://bitcoinmagazine.com/news/bitdeer-sells-281-bitcoin-holds-none",
+      "publishedAt": "2026-11-23T18:30:00.000Z",
+      "excerpt": "Bitcoin Magazine Bitdeer Sells All 281 Bitcoin It Mined Last Week, Holds None Bitdeer mined 281.1 BTC last week and sold all of it, leaving the miner with no bitcoin of its own as of Nov. 20 while American Bitcoin borrow"
     },
     {
-      "title": "Mercado Bitcoin sufre ataque de hacker y suspende depósitos y retiros",
-      "source": "BeInCrypto ES",
-      "link": "https://es.beincrypto.com/el-mercado-de-bitcoin-sufre-ataque-de-hackers-y-suspende-depositos-y-retiros/",
-      "publishedAt": "2026-11-02T13:47:21.000Z",
-      "excerpt": "Mercado Bitcoin (MB) confirmó este lunes (2) un incidente de seguridad en uno de sus sistemas y suspendió temporalmente los depósitos y retiros. En un comunicado oficial en X, el exchange afirma que no hubo pérdidas para"
+      "title": "Bitwise Head of Research: Did NVIDIA Just Ignite the Bitcoin Bull Market?",
+      "source": "Bitcoin Magazine",
+      "link": "https://bitcoinmagazine.com/videos/bitwise-head-of-research-did-nvidia-just-ignite-the-bitcoin-bull-market",
+      "publishedAt": "2026-11-23T18:21:13.000Z",
+      "excerpt": "▶ Bitcoin Magazine Bitwise Head of Research: Did NVIDIA Just Ignite the Bitcoin Bull Market? Ryan Rasmussen, Head of Research at Bitwise, joins Bitcoin Magazine TV as stocks and Bitcoin bounce on Jensen Huang's return to"
     },
     {
-      "title": "MicroStrategy y Strive compran más Bitcoin, pero los accionistas podrían sentir el impacto",
+      "title": "El exchange Bitunix se une a la red CodeVASP para reforzar el cumplimiento de la Travel Rule",
       "source": "BeInCrypto ES",
-      "link": "https://es.beincrypto.com/microstrategy-esfuerza-compra-bitcoin-noviembre-dilucion-accionistas-mstr/",
-      "publishedAt": "2026-11-02T13:46:09.000Z",
-      "excerpt": "La estrategia compra 811 Bitcoin con nuevas acciones de MSTR, reduciendo el Bitcoin por acción, mientras que las tenencias por acción de Strive aumentan. El post MicroStrategy y Strive compran más Bitcoin, pero los accio"
-    },
-    {
-      "title": "ETF de Ethereum registran su peor mes desde su debut en 2024",
-      "source": "BeInCrypto ES",
-      "link": "https://es.beincrypto.com/ethereum-etf-registran-salida-record-en-octubre/",
-      "publishedAt": "2026-11-02T11:59:10.000Z",
-      "excerpt": "Los ETF spot de Ethereum (ETH) en Estados Unidos perdieron 1.61 mil millones de dólares en octubre. Fue su mayor salida mensual desde su lanzamiento en julio de 2024. Estas salidas terminaron con una racha de 3 meses de "
-    },
-    {
-      "title": "¿Se avecina un apocalipsis bursátil esta semana? Analistas comparten sus pronósticos más atrevidos",
-      "source": "BeInCrypto ES",
-      "link": "https://es.beincrypto.com/colapso-bursatil-caida-mercado-acciones-eeuu-esta-semana/",
-      "publishedAt": "2026-11-02T10:18:00.000Z",
-      "excerpt": "Wall Street entra en una semana decisiva después de una fuerte caída el viernes. El Nasdaq cayó 2.86%, su peor día desde principios de junio, mientras que el S&P 500 retrocedió 1.82%. Ahora, los analistas advierten que l"
+      "link": "https://es.beincrypto.com/bitunix-se-une-codevasp/",
+      "publishedAt": "2026-11-23T18:00:00.000Z",
+      "excerpt": "Bitunix, un exchange global de derivados de criptomonedas, se ha unido a la red CodeVASP, un proveedor de cumplimiento de la Travel Rule con sede en Corea del Sur. Esta decisión conecta a Bitunix con un grupo de más de 3"
     }
   ]
 }

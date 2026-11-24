@@ -15,6 +15,25 @@ const SITE = (() => {
     : "https://aprendamosdecript";
 })();
 
+// Version de los recursos sin hash (mismo BUILD_ID que usa vite.config.ts).
+// El index.html es la plantilla de TODAS las paginas del prerender, asi que
+// versionar aqui propaga el query a las ~150 paginas estaticas finales.
+const BUILD_ID = (process.env.GITHUB_SHA || "dev").slice(0, 8);
+const MEDIA_URL =
+  /(["'])(\/(?!assets\/build\/)(?:(?:assets|videos|hero|blog|recursos|niveles|noticias|social-proof|lead-magnet|resources|diagrams)\/[A-Za-z0-9._%\-/]+?|logo(?:-160|-512)?|favicon|social-card|alejandro)\.(?:mp4|webm|jpg|jpeg|png|webp|avif|gif|svg|pdf|xlsx|csv|zip|woff2))(?:\?[^"']*)?\1/g;
+
+function versionHtml(file) {
+  if (!existsSync(file)) return 0;
+  let n = 0;
+  const out = readFileSync(file, "utf8").replace(MEDIA_URL, (full, quote, path) => {
+    if (path.includes("?")) return full;
+    n += 1;
+    return `${quote}${path}?v=${BUILD_ID}${quote}`;
+  });
+  if (n) writeFileSync(file, out, "utf8");
+  return n;
+}
+
 const slurp = (file) => readFileSync(resolve(dataDir, file), "utf8");
 const mtime = (file) => statSync(file).mtime.toISOString().slice(0, 10);
 const slugsOf = (file) => [
@@ -132,6 +151,8 @@ if (existsSync(dist)) mkdirSync(dist, { recursive: true });
 writeFileSync(resolve(dist, "sitemap.xml"), xml, "utf8");
 
 if (existsSync(resolve(dist, "index.html"))) {
+  const versionadas = versionHtml(resolve(dist, "index.html"));
+  console.log(`[postbuild] ${versionadas} URLs de media versionadas (?v=${BUILD_ID})`);
   copyFileSync(resolve(dist, "index.html"), resolve(dist, "404.html"));
 }
 
@@ -142,8 +163,14 @@ if (existsSync(resolve(dist, "index.html"))) {
 // el entry: leer solo el HTML borraba react/tanstack/medallion y la app en
 // produccion quedaba en blanco (404 en los chunks).
 const assets = resolve(dist, "assets");
-if (existsSync(assets)) {
-  const files = readdirSync(assets);
+// Vite emite los bundles hasheados en assets/build/ y deja public/assets/{3d,
+// lecciones} tal cual. Solo se limpia la carpeta de bundles: borrar dentro de
+// assets/ dejaba la landing sin imagenes (ERR_FS_EISDIR).
+const buildDir = resolve(assets, "build");
+if (existsSync(buildDir)) {
+  const files = readdirSync(buildDir).filter((f) =>
+    statSync(resolve(buildDir, f)).isFile()
+  );
   const known = new Set(files);
   // Cualquier token que parezca un archivo de assets; el filtro por `known`
   // evita confundir rutas con el nombre de un paquete o de un source map.
@@ -163,7 +190,7 @@ if (existsSync(assets)) {
   while (queue.length) {
     const name = queue.pop();
     if (!/\.(js|css)$/.test(name)) continue;
-    for (const next of collect(resolve(assets, name))) {
+    for (const next of collect(resolve(buildDir, name))) {
       if (!keep.has(next)) {
         keep.add(next);
         queue.push(next);
@@ -172,13 +199,8 @@ if (existsSync(assets)) {
   }
 
   for (const f of files) {
-    // Carpetas = recursos estaticos que vienen de public/ (hoy public/assets/3d
-    // con los renders 3D). Vite los copia tal cual a dist/, asi que landings
-    // dentro de dist/assets/ y jamas son bundles huerfanos: borrarlos dejaba
-    // la landing entera sin imagenes y rompia el build con ERR_FS_EISDIR.
-    if (statSync(resolve(assets, f)).isDirectory()) continue;
     if (!keep.has(f)) {
-      rmSync(resolve(assets, f));
+      rmSync(resolve(buildDir, f));
       console.log(`[postbuild] asset huerfano eliminado: ${f}`);
     }
   }

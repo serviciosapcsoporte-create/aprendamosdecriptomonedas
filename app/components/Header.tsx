@@ -10,9 +10,11 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between">
         <Link to="/" className="flex shrink-0 items-center space-x-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
           <img
-            src="/logo.png"
+            src="/logo-160.webp"
             alt="Aprendamos de Criptomonedas"
             className="h-10 w-auto"
+            width={40}
+            height={40}
             loading="eager"
           />
           <span className="font-bold text-lg">Aprendamos</span>
