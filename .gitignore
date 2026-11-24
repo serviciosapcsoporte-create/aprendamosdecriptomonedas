@@ -21,6 +21,9 @@ Thumbs.db
 .env.local
 .env.*.local
 
+# Cloudflare API token (nunca versionar)
+cf_api_token.txt
+
 # Vite cache
 .vite/
 # Artefactos exportados
