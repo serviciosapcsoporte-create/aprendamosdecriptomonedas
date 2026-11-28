@@ -35,7 +35,11 @@ function buildNavItems(): NavItem[] {
     };
   });
 
-  return [...levelItems, { title: "NOTICIAS", href: "/noticias", badge: "new" }];
+  return [
+    ...levelItems,
+    { title: "NOTICIAS", href: "/noticias", badge: "new" },
+    { title: "MERCADO", href: "/mercado" },
+  ];
 }
 
 const navItems: NavItem[] = buildNavItems();
