@@ -53,6 +53,7 @@ const staticRoutes = [
   { path: "/blog", priority: "0.7", changefreq: "weekly", from: routesDir + "/blog.tsx" },
   { path: "/noticias", priority: "0.6", changefreq: "daily", from: routesDir + "/noticias.tsx" },
   { path: "/mercado", priority: "0.6", changefreq: "daily", from: routesDir + "/mercado.tsx" },
+  { path: "/captacion", priority: "0.8", changefreq: "weekly", from: routesDir + "/captacion.tsx" },
   { path: "/recursos", priority: "0.7", changefreq: "monthly", from: routesDir + "/recursos.tsx" },
   { path: "/nivel-1-principiante", priority: "0.9", changefreq: "monthly", from: routesDir + "/nivel-1-principiante.tsx" },
   { path: "/nivel-2-intermedio", priority: "0.9", changefreq: "monthly", from: routesDir + "/nivel-2-intermedio.tsx" },

@@ -46,6 +46,7 @@ const navItems: NavItem[] = buildNavItems();
 
 /** Enlaces de la cabecera que no viven en el árbol de niveles */
 const secondaryItems: NavItem[] = [
+  { title: "Kit Gratis", href: "/captacion", badge: "new" },
   { title: "Blog", href: "/blog" },
   { title: "Recursos", href: "/recursos" },
   { title: "Acerca de mí", href: "/acerca-de" },

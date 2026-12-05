@@ -106,6 +106,7 @@ const staticRoutes = {
   "/blog": { file: "blog.tsx" },
   "/noticias": { file: "noticias.tsx" },
   "/mercado": { file: "mercado.tsx" },
+  "/captacion": { file: "captacion.tsx" },
   "/recursos": { file: "recursos.tsx" },
   "/nivel-1-principiante": { file: "nivel-1-principiante.tsx" },
   "/nivel-2-intermedio": { file: "nivel-2-intermedio.tsx" },
@@ -191,6 +192,10 @@ const OG_IMAGEN = {
   "/mercado": {
     url: "/noticias/noticias-og.webp",
     alt: "Graficos de precios y capitalizacion de criptomonedas",
+  },
+  "/captacion": {
+    url: "/noticias/noticias-og.webp",
+    alt: "Plantillas y kit institucional de analisis cripto",
   },
 };
 
